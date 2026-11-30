@@ -1,8 +1,8 @@
 # NODE XNOR T1/T2 trust-policy decision matrix v0.1
 
-**REVIEW CANDIDATE — NO POLICY APPROVAL / NO KEY ENROLLMENT / NO RUNTIME WIRING / PRODUCTION HOLD**
+**REVIEW CANDIDATE — T1.1 GOVERNANCE REQUIREMENTS OWNER-APPROVED / NO PRODUCTION TRUST-POLICY APPROVAL / NO KEY ENROLLMENT / NO RUNTIME WIRING / PRODUCTION HOLD**
 
-Purpose: make the decisions needed for a future independently reviewed issuer/key trust policy and cryptographic profile explicit. A choice shown here is a **question**, not an approved default. No live issuer, key fingerprint, provider, algorithm or parser profile is designated.
+Purpose: make the decisions needed for a future independently reviewed issuer/key trust policy and cryptographic profile explicit. Except for the explicitly recorded T1.1 governance requirements, a choice shown here is a **question**, not an approved default. No live issuer, key fingerprint, provider, algorithm or parser profile is designated.
 
 ## Evidence and provenance
 
@@ -16,7 +16,7 @@ Purpose: make the decisions needed for a future independently reviewed issuer/ke
 
 | ID | Explicit decision for human authority | Minimum evidence needed | Current disposition |
 | --- | --- | --- | --- |
-| T1.1 | Name the accountable trust-policy owner and approval quorum, including separation of issuer and approver roles | Signed or attributable governance decision and change-control record | OPEN — no approver inferred |
+| T1.1 | Name the accountable trust-policy owner and approval quorum, including separation of issuer and approver roles | Signed or attributable governance decision and change-control record | PARTIAL — owner and governance requirements approved; quorum and independent reviewer arrangements pending |
 | T1.2 | Identify permitted checkpoint issuers, their organizational identities and independently verified source-of-truth | Authenticated issuer provenance, identity verification and approval record | OPEN — no issuer approved |
 | T1.3 | Approve **out-of-band** public key fingerprints and key IDs, each bound to issuer and allowed namespace/target/scope | Fingerprint verified independently of the envelope, registry provenance and scope mapping | OPEN — public fixture keys excluded |
 | T1.4 | Select custody and signing-key protection requirements, issuance and enrollment procedure | Custody attestation, key-generation/enrollment evidence, separation of duties | OPEN |
@@ -25,6 +25,17 @@ Purpose: make the decisions needed for a future independently reviewed issuer/ke
 | T1.7 | Decide cross-repository or delegated issuer scope; explicitly deny unapproved transitive trust | Authority mapping and bounded delegation policy with negative cross-scope tests | OPEN |
 
 **Hard exclusions:** A signature produced with a deterministic public test vector, an embedded self-declared public key, a caller-supplied `approved_registry`, or a `claimed_trusted` flag must never become issuer enrollment or authorization. Unknown, missing, conflicting, revoked or expired trust roots fail closed.
+
+## T1.1 — owner-approved accountable trust-policy governance requirements
+
+Date: 2026-11-30. Authority: explicit N.B.C. approval in conversation.
+
+- Nicholas B. Carty retains originating project governance and final project approval authority.
+- Production trust-policy approval requires independently attributable technical security review.
+- Issuer, reviewer and approver responsibilities must remain explicitly distinguished. Neither an AI-generated recommendation nor a successful test constitutes independent approval.
+- Where independent verification is unavailable, production trust remains HOLD.
+
+Approval scope: preserve these governance requirements in this existing record only. The approval quorum, named independent reviewer and reviewer arrangements remain unresolved. No independent verification or technical security signoff is established. No issuer, key, registry, algorithm or production trust policy is approved. No key generation, enrollment, implementation, deployment or activation is authorized. T1.1 remains PARTIAL; T1 and T2 remain unapproved for production.
 
 ## T2 — canonical encoding and cryptographic verification policy
 
